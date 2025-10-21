@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=\, initial-scale=1.0">
+     <link rel="stylesheet" href="signUp.css"/>
+     <title>SignUp Form</title>
+</head>
+<body>
+     <h1></h1>
+     <div class="form-container">
+          <form action="/final.html">
+               <label>Planet Name</label>    
+               <input placeholder="ac09" type="text" pattern="^(?=.*[AEIOUaeiou])(?=.*\d).+$" title="Must include at least one vowel (a,e,i,o,u) and at least one digit" required/>
+               <label>Antenna Count</label>
+               <input type="number" min="0" step="2" placeholder="Enter even number" required>
+               <label>Alien ID</label>
+               <input placeholder="ZOR-XY_9999@UFO" type="text" pattern="^ZOR-[A-Z]{2}_[0-9]{4}UFO$" title="Format: ZOR-XY_9999UFO (XY = letters, 9999 = digits)" required/>
+               <label>Favorite Human Phrase</label>
+               <input id="emoji" pattern = /(?=.*(\p{P}|\p{Emoji})).+/u title="must contain atleast one emoji or punctuation" required/>
+               <label>Landing Date</label>
+               <input type="date" id="dateInput" required/>
+               <label>Duration of Stay in Days</label>
+               <input placeholder="12" required/>
+               <label>Purpose of Visit</label>
+               <input placeholder="tourism"/>
+               <button type="submit" id="submit">Submit</button>
+          </form>
+     </div>
+     <script src="index.js"></script>
+</body>
+</html>

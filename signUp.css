@@ -1,0 +1,25 @@
+body{
+     background-image: url("./Assets/alien.jpg");
+     overflow: hidden;
+}
+.form-container{
+     position: relative;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     height: 100vh;
+}
+form{
+     font-size: 20px;
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     gap: 15px;
+}
+button{
+     background-color: green;
+     color: aliceblue;
+     width: 100px;
+     position: absolute;
+     left: 45%;
+     top: 77%;
+}
